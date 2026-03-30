@@ -1,0 +1,192 @@
+/*-- scss:defaults --*/
+
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+$font-family-sans-serif: "Open Sans", sans-serif;
+$presentation-heading-font: "Montserrat", sans-serif;
+$presentation-heading-color: #2c3e50;
+$presentation-heading-font-weight: 600;
+
+// Colors
+$body-bg: #ffffff;
+$body-color: #2c3e50;
+$link-color: #3498db;
+$selection-bg: #3498db;
+
+/*-- scss:rules --*/
+
+.reveal {
+  font-size: 32px;
+}
+
+.reveal h1 {
+  font-weight: 700;
+  font-size: 2.5em;
+  color: #2c3e50;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.reveal h2 {
+  font-weight: 600;
+  font-size: 1.8em;
+  color: #34495e;
+  margin-bottom: 30px;
+}
+
+.reveal h3 {
+  font-weight: 600;
+  font-size: 1.3em;
+  color: #7f8c8d;
+}
+
+// Center content
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+// Callout styling
+.callout {
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  border-left: 5px solid;
+}
+
+.callout-tip {
+  background-color: #d4edda;
+  border-color: #28a745;
+}
+
+.callout-note {
+  background-color: #cce5ff;
+  border-color: #004085;
+}
+
+.callout-warning {
+  background-color: #fff3cd;
+  border-color: #ffc107;
+}
+
+// Tables
+.reveal table {
+  font-size: 0.8em;
+  margin: 20px auto;
+  background-color: white;
+}
+
+.reveal table th {
+  background-color: #3498db;
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+}
+
+.reveal table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  color: #2c3e50;
+  background-color: white;
+}
+
+.reveal table tr:nth-child(even) td {
+  background-color: #f2f2f2;
+  color: #2c3e50;
+}
+
+.reveal table tr:nth-child(odd) td {
+  background-color: white;
+  color: #2c3e50;
+}
+
+// Code blocks
+.reveal pre {
+  font-size: 0.6em;
+  line-height: 1.4;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+// Fragments
+.reveal .fragment {
+  margin: 15px 0;
+}
+
+// Lists
+.reveal ul, .reveal ol {
+  line-height: 1.8;
+}
+
+.reveal li {
+  margin: 10px 0;
+}
+
+// Columns
+.reveal .columns {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+// Fit text
+.r-fit-text {
+  font-size: 3em !important;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+// Smaller text slides
+.smaller {
+  font-size: 0.85em;
+}
+
+.smaller table {
+  font-size: 0.7em;
+}
+
+// Mermaid diagrams
+.mermaid {
+  background-color: transparent;
+}
+
+// Panel tabset
+.panel-tabset {
+  margin: 20px 0;
+}
+
+// Strong emphasis
+.reveal strong {
+  color: #2980b9;
+  font-weight: 600;
+}
+
+// Slide numbers
+.reveal .slide-number {
+  background-color: rgba(52, 152, 219, 0.8);
+  color: white;
+  font-size: 14px;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+// Footer
+.reveal .footer {
+  font-size: 14px;
+  color: #7f8c8d;
+}
+
+// Incremental list styling
+.reveal .incremental > * {
+  padding: 8px 0;
+}
+
+// Timeline styling (for mermaid)
+.mermaid .timeline-section {
+  font-weight: 600;
+}
